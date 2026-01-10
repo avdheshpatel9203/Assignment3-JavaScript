@@ -28,5 +28,11 @@ const greetingButton = document.getElementById("greeting-button");
 greetingButton.addEventListener("click", function () {
   const nameInput = document.getElementById("name-input").value;
   const greetingName = document.getElementById("greeting-name");
-  greetingName.textContent = ", " + nameInput + "!";
+
+  if (nameInput) {
+    greetingName.textContent = ", " + nameInput + "!";
+  } else {
+    greetingName.textContent = "";
+  }
 });
+
